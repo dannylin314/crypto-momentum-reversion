@@ -1,5 +1,7 @@
 # crypto-momentum-reversion
 
+**Project dates:** August to December 2026 (the forward test is still running). First published here on 9 October 2026 as a single snapshot, so the commit history does not show the working period.
+
 A research project that tests one specific market-microstructure edge end to end:
 **thin-liquidity crypto perpetuals that pump violently tend to mean-revert, so
 short the exhaustion and scale out of the drop.** It goes from a hypothesis, to a
